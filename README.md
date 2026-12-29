@@ -1,88 +1,116 @@
 
+<!--
+=========================================================
+ NEXUS // RAKESH YADAV
+ Personal GitHub Profile
+ Theme: Cyberpunk / Electric Blue / Obsidian Black
+=========================================================
+-->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B13,50:10243A,100:087E8B&text=THE%20EXPLORER'S%20LAB&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=RAKESH%20YADAV%20%2F%20DIGITAL%20IDENTITY&descAlignY=58&descSize=13&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:02040A,45:071B35,100:075985&text=RAKESH%20YADAV&fontSize=54&fontColor=E0F2FE&fontAlignY=38&desc=SOFTWARE%20DEVELOPER%20%2F%20TECHNOLOGY%20EXPLORER&descSize=13&descAlignY=58&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=500&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=Software+%E2%80%A2+Space+%E2%80%A2+Robotics;Turning+curiosity+into+technology.;Building+things+that+connect+ideas+to+reality." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+Digital+Experiences.;Exploring+the+Physical+World.;Connecting+Technology+and+Science.;Curiosity+Drives+Innovation." />
 
 <br/><br/>
 
-**COMPUTER SCIENCE GRADUATE · STARGUIDE · TECHNOLOGY EXPLORER**
-
-[GitHub](https://github.com/YOUR_USERNAME) ·
-[LinkedIn](YOUR_LINKEDIN_URL) ·
-[Email](mailto:YOUR_EMAIL)
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=38BDF8"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/CONTACT-071B35?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
+</a>
 
 </div>
 
 ---
 
-# 00 / THE PERSON BEHIND THE PROJECTS
+<div align="center">
 
-I am Rakesh Yadav.
+### `01 / IDENTITY`
 
-My interests live at the intersection of technology, science and creativity.
+**I DON'T JUST EXPLORE TECHNOLOGY. I EXPLORE WHAT CAN BE BUILT WITH IT.**
 
-With a background in Computer Science and an interest in astronomy, engineering and emerging technologies, I enjoy exploring how ideas can become real-world experiences and useful products.
+</div>
 
-I don't want to restrict myself to one technology or one discipline.
+I'm Rakesh Yadav, a Computer Science graduate, software developer and technology explorer interested in connecting the digital and physical worlds.
 
-I want to understand how things work, experiment with possibilities and build solutions that make a difference.
+My journey extends beyond programming. From building software platforms and experimenting with electronics to exploring astronomy and creating educational experiences, I enjoy working where different disciplines meet.
 
-> Curiosity is my starting point. Building is my way of exploring.
+I believe in learning through experimentation, building practical solutions and continuously pushing the boundaries of what I understand.
 
 ---
 
-# 01 / MY UNIVERSE
+## `02 / OPERATIONAL DOMAINS`
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
-### ◈ DIGITAL SYSTEMS
+### ◈ 01 — DIGITAL SYSTEMS
 
-**Building the digital world.**
+**Engineering the digital world.**
 
-Web applications, business platforms, databases, automation and software solutions.
+- Web applications
+- Business management platforms
+- Database architecture
+- Software development
+- Automation
 
-`Software` `Web` `Database`
+<sub>SOFTWARE / DEVELOPMENT / SYSTEMS</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ COSMIC EXPLORATION
+### ◈ 02 — COSMIC EXPLORATION
 
 **Understanding the universe.**
 
-Astronomy, telescope observation, space science, science communication and astro-tourism.
+- Astronomy and astrophysics
+- Telescope observation
+- Space science
+- Science communication
+- Astronomy education
 
-`Astronomy` `Space` `Education`
+<sub>SPACE / SCIENCE / EXPLORATION</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### ◈ PHYSICAL COMPUTING
+### ◈ 03 — PHYSICAL COMPUTING
 
 **Making technology tangible.**
 
-Robotics, microcontrollers, electronics, embedded systems and hardware experiments.
+- Robotics
+- Embedded systems
+- Arduino and STM32
+- Electronics
+- Hardware integration
 
-`Robotics` `Electronics` `Embedded`
+<sub>HARDWARE / ENGINEERING / ROBOTICS</sub>
 
 </td>
 <td width="50%" valign="top">
 
-### ◈ FUTURE EXPERIMENTS
+### ◈ 04 — FUTURE TECHNOLOGY
 
-**Exploring what comes next.**
+**Exploring the possibilities.**
 
-Artificial intelligence, automation, educational technology and innovative concepts.
+- Artificial intelligence
+- Intelligent automation
+- Educational technology
+- Creative problem solving
+- Experimental projects
 
-`AI` `Innovation` `Experiments`
+<sub>AI / INNOVATION / EXPERIMENTATION</sub>
 
 </td>
 </tr>
@@ -90,142 +118,164 @@ Artificial intelligence, automation, educational technology and innovative conce
 
 ---
 
+## `03 / SELECTED EXPEDITIONS`
 
-# 02 / SELECTED EXPEDITIONS
+*Every project starts with a question. Building is the exploration.*
 
-*Ideas in progress. Experiments in motion.*
-
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top">
 
 ### 🚀 ORION CREW
 
-<sub>01 / SOFTWARE & BUSINESS SYSTEMS</sub>
+`SOFTWARE / BUSINESS SYSTEMS`
 
-A unified company operating platform designed to connect employee management, business workflows and organizational operations.
+A unified company operating platform designed to bring employee management, organizational workflows and business operations together.
 
-**Focus:** Web Development · Databases · Automation
+**Exploring:** Full-stack development, databases, access control and automation.
 
-[Explore Project →](https://github.com/YOUR_USERNAME)
+**Status:** In development.
+
+[↗ Explore repository](https://github.com/YOUR_USERNAME)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🤖 MINI MARS ROVER
 
-<sub>02 / ROBOTICS & EMBEDDED SYSTEMS</sub>
+`ROBOTICS / EMBEDDED SYSTEMS`
 
-A miniature Mars-inspired rover exploring remote control, camera streaming, electronics and hardware integration.
+A miniature Mars-inspired rover focused on remote movement, camera streaming, electronics and experimental control systems.
 
-**Focus:** Robotics · Electronics · Embedded Systems
+**Exploring:** Microcontrollers, hardware integration and robotics.
 
-[Explore Project →](https://github.com/YOUR_USERNAME)
+**Status:** In development.
+
+[↗ Explore repository](https://github.com/YOUR_USERNAME)
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
 ### 🌌 SPACEAN
 
-<sub>03 / EDUCATION & SPACE TECHNOLOGY</sub>
+`EDTECH / ASTRONOMY`
 
-An interactive astronomy learning experience designed to make space science engaging through storytelling and activities.
+An interactive astronomy learning concept designed to make space science engaging through storytelling, exploration and educational activities.
 
-**Focus:** Astronomy · EdTech · Interactive Learning
+**Exploring:** Interactive learning, educational technology and astronomy.
 
-[Explore Project →](https://github.com/YOUR_USERNAME)
+**Status:** Concept / development.
+
+[↗ Explore repository](https://github.com/YOUR_USERNAME)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🔭 STARS & BEYOND
 
-<sub>04 / SCIENCE & EXPLORATION</sub>
+`ASTRONOMY / SCIENCE COMMUNICATION`
 
-Exploring astronomy education, telescope observation, science communication and innovative astro-tourism experiences.
+Exploring ways to bring astronomy closer to people through stargazing, telescope observation, space education and astro-tourism experiences.
 
-**Focus:** Astronomy · Science · Innovation
+**Exploring:** Astronomy, science outreach and experiences.
 
-[Explore Project →](https://github.com/YOUR_USERNAME)
+**Status:** Ongoing exploration.
+
+[↗ Explore my work](https://starscapes.zone/)
 
 </td>
 </tr>
 </table>
 
-
-# 03 / THE TOOLBOX
-
-**Software & Programming**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-
-**Frameworks & Platforms**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-**Hardware & Electronics**
-
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-
 ---
 
-# 04 / ACTIVITY TRANSMISSION
+## `04 / TECHNOLOGY STACK`
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=080B13&color=67E8F9&line=0E7490&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CONTRIBUTION%20JOURNEY"/>
+**PROGRAMMING**
+
+<img src="https://skillicons.dev/icons?i=python,js,html,css,dart&theme=dark" />
 
 <br/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080B13&title_color=67E8F9&icon_color=67E8F9&text_color=CBD5E1"/>
+**FRAMEWORKS & PLATFORMS**
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080B13&title_color=67E8F9&text_color=CBD5E1"/>
+<img src="https://skillicons.dev/icons?i=flutter,firebase,nodejs,vite,git,github,vscode&theme=dark" />
+
+<br/>
+
+**HARDWARE & ELECTRONICS**
+
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark" />
 
 </div>
 
 ---
 
-# 05 / CURRENT RESEARCH LOG
+## `05 / ACTIVITY MONITOR`
 
-| Area | Current direction |
-|---|---|
-| Software | Full-stack applications and business systems |
-| AI | AI-powered workflows and automation |
-| Robotics | Remote-controlled rover development |
-| Electronics | Microcontrollers and embedded systems |
-| Astronomy | Space science and observation |
-| Education | Interactive technology-based learning |
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=070A12&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"/>
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=070A12&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=070A12&title_color=38BDF8&text_color=CBD5E1"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=070A12&ring=38BDF8&fire=0EA5E9&currStreakLabel=38BDF8"/>
+
+</div>
 
 ---
 
-# 06 / BEYOND THE CODE
+## `06 / CURRENT TRANSMISSION`
 
-I believe the most interesting innovations happen when different disciplines meet.
+| Field | Exploration |
+|:---|:---|
+| SOFTWARE | Building useful applications and digital systems |
+| AI | Exploring intelligent tools and automation |
+| ROBOTICS | Mini rover development and hardware integration |
+| ELECTRONICS | Embedded systems and microcontrollers |
+| SPACE | Astronomy and science communication |
+| EDUCATION | Interactive learning experiences |
 
-Software can control hardware. Astronomy can inspire education. Engineering can turn imagination into something tangible.
+---
 
-That is the kind of work I want to keep exploring.
-
-**I am always open to interesting ideas, collaborations and opportunities to build.**
+## `07 / THE PHILOSOPHY`
 
 <div align="center">
 
 <br/>
 
-### THE UNIVERSE IS BIG. STAY CURIOUS.
+### "THE BEST WAY TO PREDICT THE FUTURE IS TO BUILD SOMETHING THAT BELONGS TO IT."
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:087E8B,50:10243A,100:080B13"/>
+<br/>
+
+**THINK DIFFERENTLY. BUILD FEARLESSLY. EXPLORE ENDLESSLY.**
+
+<br/>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://github.com/YOUR_USERNAME?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-38BDF8?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<sub>NEXUS // RAKESH YADAV · PERSONAL DIGITAL LABORATORY</sub>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:075985,50:071B35,100:02040A"/>
 
 </div>
