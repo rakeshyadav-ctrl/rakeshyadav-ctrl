@@ -90,62 +90,71 @@ Artificial intelligence, automation, educational technology and innovative conce
 
 ---
 
+
 # 02 / SELECTED EXPEDITIONS
 
-*Things I am building, developing and exploring.*
+*Ideas in progress. Experiments in motion.*
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&text=ORION%20CREW&fontSize=27&fontColor=FFFFFF&color=0F2942&desc=COMPANY%20OPERATING%20PLATFORM&descSize=10"/>
+### 🚀 ORION CREW
 
-**A unified digital workspace.**
+<sub>01 / SOFTWARE & BUSINESS SYSTEMS</sub>
 
-A company platform concept bringing employee operations, dashboards, business workflows and role-based access into one system.
+A unified company operating platform designed to connect employee management, business workflows and organizational operations.
 
-`Web Development` `Database` `Business Systems`
+**Focus:** Web Development · Databases · Automation
+
+[Explore Project →](https://github.com/YOUR_USERNAME)
 
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&text=MARS%20ROVER&fontSize=27&fontColor=FFFFFF&color=173C36&desc=ROBOTICS%20EXPERIMENT&descSize=10"/>
+### 🤖 MINI MARS ROVER
 
-**Bringing exploration closer.**
+<sub>02 / ROBOTICS & EMBEDDED SYSTEMS</sub>
 
-A miniature Mars-inspired rover project involving movement, remote control, camera streaming and electronics.
+A miniature Mars-inspired rover exploring remote control, camera streaming, electronics and hardware integration.
 
-`Robotics` `Embedded Systems` `Electronics`
+**Focus:** Robotics · Electronics · Embedded Systems
+
+[Explore Project →](https://github.com/YOUR_USERNAME)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&text=SPACEAN&fontSize=27&fontColor=FFFFFF&color=28204B&desc=ASTRONOMY%20LEARNING%20EXPERIENCE&descSize=10"/>
+### 🌌 SPACEAN
 
-**Making space accessible.**
+<sub>03 / EDUCATION & SPACE TECHNOLOGY</sub>
 
-An astronomy learning experience concept with interactive activities, educational storytelling and space exploration.
+An interactive astronomy learning experience designed to make space science engaging through storytelling and activities.
 
-`EdTech` `Astronomy` `Interactive Learning`
+**Focus:** Astronomy · EdTech · Interactive Learning
+
+[Explore Project →](https://github.com/YOUR_USERNAME)
 
 </td>
 <td width="50%" valign="top">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=100&text=STARS&fontSize=27&fontColor=FFFFFF&color=17324A&desc=SCIENCE%20COMMUNICATION&descSize=10"/>
+### 🔭 STARS & BEYOND
 
-**Connecting people with the universe.**
+<sub>04 / SCIENCE & EXPLORATION</sub>
 
-Exploring astronomy education, stargazing experiences, observation and ways to communicate science.
+Exploring astronomy education, telescope observation, science communication and innovative astro-tourism experiences.
 
-`Science` `Education` `Astro-tourism`
+**Focus:** Astronomy · Science · Innovation
+
+[Explore Project →](https://github.com/YOUR_USERNAME)
 
 </td>
 </tr>
 </table>
 
----
 
 # 03 / THE TOOLBOX
 
