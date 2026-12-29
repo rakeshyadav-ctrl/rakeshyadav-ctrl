@@ -1,108 +1,164 @@
 
-<div align="center">
-
-# 👋 Hey, I'm Rakesh Yadav
-
-### Computer Science Graduate | Developer | Technology Enthusiast
-
-**Building ideas into real-world technology.**
-
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&logo=github&color=181717)](https://github.com/YOUR_USERNAME)
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=blue)](https://github.com/YOUR_USERNAME)
-
-</div>
-
----
-
-## 🚀 About Me
-
-I'm a Computer Science graduate passionate about technology, software development, electronics, astronomy and innovation.
-
-- 💻 Interested in building practical software solutions.
-- 🤖 Exploring AI, automation and emerging technologies.
-- 🔭 Working on projects involving astronomy and educational technology.
-- ⚡ Exploring embedded systems, robotics and electronics.
-- 🌱 Continuously learning and improving my development skills.
-- 🎯 My goal is to turn creative ideas into useful products.
-
----
-
-## 🛠️ Tech Stack & Tools
+<!-- =====================================================
+     RAKESH YADAV | GITHUB PROFILE
+     Replace YOUR_USERNAME and social links before publishing.
+====================================================== -->
 
 <div align="center">
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Development & Tools
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
-### Electronics & Hardware
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white)
-
-</div>
-
----
-
-## 💡 Featured Projects
-
-### 🌌 Orion Crew
-A unified company management platform designed to streamline employee operations, dashboards and business workflows.
-
-### 🚀 Mini Mars Rover
-A robotics project inspired by Mars exploration, focusing on remote control, camera streaming and embedded systems.
-
-### 🪐 Spacean
-An interactive astronomy learning experience designed to make space science engaging and accessible.
-
-### 🔭 Astronomy & Space Technology
-Exploring astronomy, educational technology and innovative ways to bring the universe closer to people.
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:1D4ED8&height=230&section=header&text=RAKESH%20YADAV&fontSize=55&fontColor=FFFFFF&fontAlignY=40&desc=Developer%20%7C%20Builder%20%7C%20Explorer&descSize=17&descAlignY=60&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality.;Exploring+Technology+Beyond+Limits.;Software+%7C+Robotics+%7C+Space+%7C+AI;Always+Learning.+Always+Building." />
+
+<br/><br/>
+
+<a href="https://github.com/YOUR_USERNAME">
+<img src="https://img.shields.io/badge/GitHub-Profile-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🏆 My Developer Mindset
+## / ABOUT ME
 
-> "Don't just learn technology. Build something meaningful with it."
+```yaml
+name: Rakesh Yadav
+education: Computer Science Graduate
+role: Technology Enthusiast & Developer
 
-I believe in learning by building, experimenting, solving problems and continuously improving.
+interests:
+  - Software Development
+  - Artificial Intelligence
+  - Robotics & Embedded Systems
+  - Astronomy & Space Technology
+  - Automation
+
+mindset: Learn | Build | Experiment | Improve
+```
+
+I enjoy exploring the intersection of software, hardware and innovation.
+
+My approach is simple: understand a problem, experiment with technology and build something useful.
 
 ---
 
-## 🤝 Let's Connect
+## / TECH ARSENAL
+
+**Languages**
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,dart&theme=dark" />
+</p>
+
+**Frameworks & Development**
+
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,firebase,nodejs,vite,git,github,vscode&theme=dark" />
+</p>
+
+**Hardware & Exploration**
+
+<p>
+<img src="https://skillicons.dev/icons?i=arduino&theme=dark" />
+</p>
+
+---
+
+## / SELECTED PROJECTS
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 Orion Crew
+
+**Company Management Platform**
+
+Developing a unified platform for employee management, business operations and role-based dashboards.
+
+`Web Development` `Database` `Automation`
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Mini Mars Rover
+
+**Robotics & Embedded Systems**
+
+A miniature rover inspired by Mars exploration, featuring remote control, camera streaming and hardware integration.
+
+`Robotics` `Arduino` `Electronics`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌌 Spacean
+
+**Astronomy Learning Experience**
+
+An interactive space-learning concept designed to make astronomy accessible and engaging.
+
+`Education` `Technology` `Astronomy`
+
+</td>
+<td width="50%" valign="top">
+
+### 🔭 Space & Astronomy
+
+**Exploration & Innovation**
+
+Exploring astronomy, space science and technology-driven educational experiences.
+
+`Space Science` `Research` `Innovation`
+
+</td>
+</tr>
+</table>
+
+---
+
+## / GITHUB ANALYTICS
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_PORTFOLIO_URL)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=transparent&hide_border=true&title_color=60A5FA&icon_color=60A5FA&text_color=CBD5E1&rank_icon=github"/>
 
-### Thanks for visiting! ⭐
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=transparent&hide_border=true&title_color=60A5FA&text_color=CBD5E1"/>
 
-**Keep Exploring. Keep Building. Keep Innovating.**
+<br/><br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=transparent&hide_border=true&ring=60A5FA&fire=3B82F6&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8"/>
+
+</div>
+
+---
+
+## / CURRENT MISSION
+
+- [ ] Improve full-stack development skills.
+- [ ] Explore AI-powered applications.
+- [ ] Develop robotics and embedded projects.
+- [ ] Build meaningful open-source projects.
+- [ ] Keep learning and experimenting.
+
+---
+
+<div align="center">
+
+### THINK. BUILD. EXPLORE.
+
+*Technology is not just about what exists. It's about what we can create.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,50:0F172A,100:020617&height=120&section=footer" width="100%"/>
 
 </div>
